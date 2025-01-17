@@ -1,4 +1,5 @@
 Thailand celebrates a variety of festivals and diverse culture. Makha Bucha is one among the most sacred festivals that give great importance among Buddhists. It is one of the Pūjās that have been celebrated on the full moon day of the Third Lunar month. This also takes place in other countries including Laos, Sri Lanka, and Cambodia. Other names include Māgha Pūjā and Sangha Day. In 2025, it shall be held on 12th February, which shall see devotion and tourists joined as one towards participating in spiritual activities in pursuance with this festival.
+![1  Makha Bucha Day in Thailand](https://github.com/user-attachments/assets/2e245b31-2d8b-4ec4-b1eb-f896765f8691)
 
 # What is the Makha Bucha Day?
 
@@ -9,6 +10,7 @@ On this day, 1250 Arahants congregated to hear Buddha's sermon in the city of Ra
 # How is Makha Bucha celebrated in Thailand?
 
 Makha Bucha is recognized as a National Holiday and marked by religious activities that take place in Temples in Thailand. These activities are an opportunity for mindfulness, accumulating merit, and reaffirming their commitment to the Buddha's teachings. You can participate and learn  traditions which are below mentioned:
+![2  Makha Bucha Celebration](https://github.com/user-attachments/assets/df79dcff-a968-4a23-ba97-54551b51c735)
 
 **1. Visiting Temples:** Thai Buddhists visit Local Temples (Wat)  to donate to Monks, and tribute to the Buddha. If you want to participate in religious ceremonies then you should visit temples during the Makha Bucha, but make sure before entering, remove your shoes, dress modestly and follow local customs. 
 
@@ -19,6 +21,7 @@ Makha Bucha is recognized as a National Holiday and marked by religious activiti
 **4. Making Merit:** Many Buddhists make merit by releasing captive animals in addition to offering participation in processions and alms. You should also do this kind of work that symbolizes the release of negative karma and the wish for liberation from suffering for all beings. 
 
 # Celebrate Makha Bucha in Thailand with a Convenient Tourist e-Visa
+![3  Tourist e visa](https://github.com/user-attachments/assets/15c3a906-3ffa-40be-a38c-6d2bcec9769c)
 
 If you want to celebrate or participate on Makha Bucha Day in Thailand, you will need a Tourist e visa. From January 2025, This country provides [Thailand tourist  e visa online](https://thailand-e-visas.com/thailand-tourist-e-visa/) worldwide that can help you to enter Thailand and attend religious and cultural events such as Makha Bucha. This e visa allows you for a short stay, which depends on your Nationality. 
 
