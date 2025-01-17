@@ -2,3 +2,4 @@ I'm John William, a passionate explorer and travel enthusiast, dedicated to disc
 
 My Blogs: 
 1. [Makha Bucha Day in Thailand: Spiritual Celebration 2025](https://github.com/JohnWilliam21/Blogs/wiki/Makha-Bucha-Day-in-Thailand:-Spiritual-Celebration-2025)
+2. Top 7 Hidden Morocco Destinations You Must Visit in 2025
